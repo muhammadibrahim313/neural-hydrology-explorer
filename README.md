@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/cover.jpg" alt="Rain falls on hills, runs into a river, and the river becomes a curve" width="92%"></p>
+
 <h1 align="center">🌊 Neural Hydrology Explorer</h1>
 
 <p align="center">
